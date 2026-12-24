@@ -1,0 +1,8 @@
+# Copy this file to .dev.vars for local development.
+# Never commit .dev.vars or real secrets.
+SHOPIFY_CLIENT_ID=replace-with-shopify-client-id
+SHOPIFY_CLIENT_SECRET=replace-with-shopify-app-client-secret
+SHOPIFY_SHOP_DOMAIN=mistline-coffee-demo.myshopify.com
+SHIPPING_API_URL=http://127.0.0.1:8787/mock-shipping/shipments
+MOCK_SHIPPING=1
+MOCK_FAIL_RATE=0

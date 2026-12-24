@@ -1,0 +1,16 @@
+name = "shopify-order-sync"
+main = "src/index.ts"
+compatibility_date = "2025-10-01"
+
+[vars]
+APP_VERSION = "1.0.0"
+SHOPIFY_API_VERSION = "2026-10"
+SHOPIFY_SHOP_DOMAIN = "your-dev-store.myshopify.com"
+SHOPIFY_CLIENT_ID = "REPLACE_WITH_SHOPIFY_CLIENT_ID"
+SHIPPING_API_URL = "internal:mock"
+MOCK_SHIPPING = "1"
+MOCK_FAIL_RATE = "0"
+
+[[kv_namespaces]]
+binding = "ORDER_SYNC_KV"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
